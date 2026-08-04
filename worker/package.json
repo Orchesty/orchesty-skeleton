@@ -13,21 +13,21 @@
   "keywords": [],
   "author": "info@hanaboso.com",
   "dependencies": {
-    "@orchesty/nodejs-sdk": "^5.0.10"
+    "@orchesty/nodejs-sdk": "catalog:"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.5",
+    "@eslint/eslintrc": "^3.3.6",
     "@eslint/js": "^10.0.1",
     "@hanaboso/eslint-plugin": "^1.2.5",
     "@orchesty/nodejs-ai": "^1.0.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^25.7.0",
+    "@types/node": "^26.1.2",
     "axios-mock-adapter": "^2.1.0",
     "copyfiles": "^2.4.1",
-    "eslint": "^10.3.0",
+    "eslint": "catalog:",
     "jest": "^30.4.2",
     "nodemon": "^3.1.14",
-    "ts-jest": "^29.4.9",
+    "ts-jest": "^29.4.12",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   }
