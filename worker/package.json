@@ -16,18 +16,16 @@
     "@orchesty/nodejs-sdk": "catalog:"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.6",
-    "@eslint/js": "^10.0.1",
-    "@hanaboso/eslint-plugin": "^1.2.5",
-    "@orchesty/nodejs-ai": "^1.0.0",
+    "@hanaboso/eslint-plugin": "^2.0.0",
+    "@orchesty/nodejs-ai": "^1.1.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.1.2",
+    "@types/node": "^26.6.11",
     "axios-mock-adapter": "^2.1.0",
     "copyfiles": "^2.4.1",
-    "eslint": "catalog:",
-    "jest": "^30.4.2",
+    "eslint": "^10.16.0",
+    "jest": "^30.5.2",
     "nodemon": "^3.1.14",
-    "ts-jest": "^29.4.12",
+    "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   }

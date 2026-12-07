@@ -1,4 +1,5 @@
-DCS=docker compose exec -T worker
+DC=docker compose
+DCS=$(DC) exec -T worker
 IMAGE=EDIT_ME:$(TAG)
 
 .env:
@@ -15,11 +16,11 @@ docker-compose.ci.yml:
 	sed -r 's/^(\s+ports:)$$/#\1/g; s/^(\s+- \$$\{DEV_IP\}.*)$$/#\1/g' docker-compose.yaml > docker-compose.ci.yml
 
 docker-up-force: .env
-	docker-compose pull --ignore-pull-failures
-	docker-compose up -d --force-recreate --remove-orphans
+	$(DC) pull --ignore-pull-failures
+	$(DC) up -d --force-recreate --remove-orphans
 
 docker-down-clean: .env
-	docker-compose down -v
+	$(DC) down -v
 
 start:
 	$(DCS) pnpm run start

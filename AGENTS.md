@@ -66,4 +66,4 @@ For day-to-day code edits, the dev runner picks up changes automatically. You on
 
 ## Rules
 
-The full per-rule list and YAML-frontmatter conventions live in the [`@orchesty/nodejs-ai` README](https://github.com/Orchesty/orchesty-nodejs-ai). The pack covers project architecture, naming, applications, connectors, batches, custom nodes, testing, and topology JSON.
+The full per-rule list and YAML-frontmatter conventions live in the [`@orchesty/nodejs-ai` README](https://github.com/Orchesty/orchesty-nodejs-ai). The pack covers project architecture, naming, applications, connectors, batches, custom nodes, user interaction (Confirm / Question nodes), actions for the Orchesty MCP server, testing, topology JSON, and the topology MCP manifest.
